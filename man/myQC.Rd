@@ -33,5 +33,3 @@ print(result$`Awaiting QC`)
 }
 
 }
-\keyword{experimental}
-\keyword{internal}
