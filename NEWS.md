@@ -13,16 +13,7 @@
   log, defaulting to 20 days. Use `Inf` to include all history; tables can
   span multiple pages. (#220)
 
-- Replaced `getFigurePathsFromTex()` and `getTablePathsFromTex()` with
-  `getAssetPathsFromTex()`. Pass the main report path to get a list of `figures`
-  and `tables` from one LaTeX build. LaTeX resolves macros, conditions, imports,
-  and nested sections; failed builds raise an error instead of returning a
-  partial list. The source-only parser has been removed. (#228)
-
 ## Bug fixes
-
-- Fixed TeX asset discovery omitting external tables after an inline table in
-  the same report section. (#233)
 
 - `logAccept()` now requires an existing log entry for every file. Use
   `logAssign()` for files with no log history; an entry at any revision

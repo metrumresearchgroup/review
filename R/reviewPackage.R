@@ -25,11 +25,9 @@ globalVariables(
     "QCSTATUS",
     "Day(s) since last edit",
     "datetime_diff",
-    "idx",
     "path",
     "page",
     "type",
-    "code_path",
     "QCLOG"
   )
 )
