@@ -22,7 +22,7 @@
 #' print(result$`Awaiting QC`)
 #' }
 #'
-#' @keywords internal experimental
+#' @export
 myQC <- function(.within_days = Inf) {
   
   .user <- svnProjInfo()$this_svn_user

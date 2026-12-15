@@ -14,8 +14,8 @@
 #' @param ... arguments passed to logQueue
 #' 
 #' @details 
-#' Can be undone with logRevert(). Calls logAppend(), which gives an error if
-#' the origin is NA (default) and no precedent exists.
+#' Calls logAppend(), which gives an error if the origin is NA (default) and 
+#' no precedent exists.
 #' 
 #' @usage 
 #' logAccept(
